@@ -1,0 +1,19 @@
+# Blank decision. It does NOT authorize any action.
+action_id: null
+action_description: null
+scope: null
+artifact_version: null
+requested_level: null
+risk_profile: null
+gate: null
+gate_status: null    # PASS | CONDITIONAL_PASS | BLOCKED | ESCALATED
+agent_action: null   # PROCEED | REVISE | INVESTIGATE | ESCALATE
+reasons: []          # applicable S01-S12
+required_vo_ids: []
+evidence_refs: []
+conditions: []
+allowed_parallel_work: []
+authority: null
+approval_ref: null
+residual_risk: null
+decision_time: null

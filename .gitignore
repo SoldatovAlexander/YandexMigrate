@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Секреты и результаты локальных запусков не должны попадать в git.
+*.csv
+*.tsv
+*.sqlite
+*.sqlite3
+*.db
+*.html
+!docs/**
+backups/
+y2b-backups/
+Y2B-backups/
+*.log
+user-data/
+*.y2b-state.json
+History
+History-wal
+History-shm
+History-journal
+Bookmarks
+Login Data
+Local State
+.verilayer/local-runs/

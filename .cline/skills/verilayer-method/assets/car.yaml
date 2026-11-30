@@ -1,0 +1,16 @@
+# RESEARCH EXAMPLE / NOT A PROOF. Create only for a material contradiction.
+car_id: "CAR-REPLACE"
+source: []             # two authoritative requirements/sources
+level: null            # L0-L5
+scope: null
+improves: null
+worsens: null
+ideal_result: null
+resources: []
+strategies: []         # >=2 structurally distinct options
+tradeoffs: null
+harmful_effects: null
+linked_vo: []
+proposed_evidence: []
+owner: null
+status: "OPEN"

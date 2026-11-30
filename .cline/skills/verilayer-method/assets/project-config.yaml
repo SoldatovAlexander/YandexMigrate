@@ -1,0 +1,14 @@
+# Illustration only. Fill from actual project and authorized owners.
+method: "VeriLayer Method"
+version: "0.5"
+edition: "full"
+status: "PUBLIC_REVIEW_DRAFT"
+records_directory: ".verilayer"
+risk_profile: null  # must be assessed: Lite | Standard | Critical
+intent_source: null  # actual brief/revision, never invented
+acceptance_owner: null
+approved_action_scope: null
+experimental_research:
+  mode: "advisory-only"  # not part of normative v0.5
+  enabled_experiments: [] # none until explicitly selected
+trusted_runtime_policy: null  # this skill provides none

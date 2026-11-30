@@ -1,0 +1,22 @@
+# Blank evidence record. No run or approval is asserted.
+id: "EV-REPLACE"
+vo_id: null
+claim: null
+artifact_id: null
+object_version: null
+origin_level: null
+target_level: null
+scope: null
+method: null
+run_status: "NOT_RUN" # NOT_RUN | EXECUTED_PASS | EXECUTED_FAIL | INFRA_BLOCKED | INCONCLUSIVE
+result: null
+source_ref: null        # real primary artifact URI/path if one exists
+command_or_review_protocol: null
+inputs: null
+environment: null
+timestamp: null
+author_or_tool: null
+reviewer: null
+negative_results: []
+reproducibility: null
+limitations: "Not verified"

@@ -1,0 +1,19 @@
+# EXAMPLE / NOT VERIFIED. One file/record per real claim if useful.
+id: "VO-REPLACE"
+claim: "UNDEFINED: write falsifiable claim"
+source: null
+artifact_id: null
+version: null
+origin_level: "L0"
+target_level: "L5"
+expected_evidence: null
+verification_method: null
+blocking_gate: null
+dependencies: []
+risk_profile: null # Lite | Standard | Critical
+owner: null
+reviewer: null
+status: "OPEN" # OPEN | PLANNED | SUPPORTED | VERIFIED | FAILED | WAIVED
+evidence_refs: []
+residual_risk: "Unassessed"
+linked_car: null

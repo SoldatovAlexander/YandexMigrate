@@ -1,0 +1,66 @@
+# Шаблон свидетельств живой проверки переноса истории (разбирается как YAML).
+#
+# Инструкции по заполнению — в комментариях ниже. Пока поля не заполнены
+# по обеим ОС, VERIFIED_HISTORY_PAIRS остаётся пустым.
+#
+# Как заполнять:
+# - Копируйте этот файл в docs/evidence-<os>-<дата>.yaml.
+# - Указывайте версии браузеров и ОС полностью.
+# - Никогда не используйте личные профили; только чистые тестовые профили.
+# - Каждая строка действия должна заканчиваться наблюдаемым фактом, а не ожиданием.
+# - Запись истории остаётся заблокированной (VERIFIED_HISTORY_PAIRS пуст),
+#   пока шаблон не заполнен по обеим ОС.
+
+PLATFORM: null  # darwin | win32
+OS_VERSION: null  # например, "macOS 15.2" / "Windows 11 23H2"
+YANDEX_BROWSER_VERSION: null  # из Яндекс.Браузер → Справка → О браузере
+BRAVE_VERSION: null  # из brave://version
+SOURCE_PROFILE: null  # путь к отдельному тестовому профилю Яндекс.Браузера
+TARGET_PROFILE: null  # путь к отдельному тестовому профилю Brave
+TOOL_REVISION: null  # вывод y2b.source_revision()
+
+STEPS:
+  # 1. Подготовка: на тестовом профиле источника создать ~20 адресов с разными
+  #    датами, включая один и тот же адрес дважды и адрес, уже есть в Brave.
+  - id: prepare_source
+    done: null  # да/нет
+    observed: null  # что реально сделано и увидено
+
+  # 2. history-check до запуска Brave: статус allowed/unverified и отпечатки.
+  - id: check_before
+    status: null
+    source_meta: null
+    target_meta: null
+    visit_columns_equal: null  # да/нет
+
+  # 3. Первый перенос: merge --apply с временной записью в VERIFIED_HISTORY_PAIRS.
+  #    После завершения: запустить Brave, открыть историю (Ctrl/Cmd+Y).
+  - id: first_merge
+    inserted_urls: null
+    inserted_visits: null
+    skipped_duplicates: null
+    brave_shows_transferred: null  # да/нет, сколько адресов видно
+    dates_match_source: null  # да/нет, сверить выборочно с источником
+    brave_old_history_present: null  # да/нет — прежняя история Brave на месте
+    integrity_ok: null  # PRAGMA integrity_check на целевом History после запуска
+
+  # 4. Повторный перенос тем же источником: дубли не должны появиться.
+  - id: second_merge
+    inserted_visits: null  # ожидается 0
+    skipped_duplicates: null  # ожидается равно числу посещений источника
+    brave_total_visits_unchanged: null  # да/нет
+
+  # 5. Восстановление: rollback --force после первого переноса.
+  - id: restore
+    restored_files: null
+    brave_shows_transferred_after_restore: null  # нет
+    brave_old_history_present: null  # да
+
+  # 6. Повторная сверка схем после всех операций.
+  - id: check_after
+    status: null
+    integrity_ok: null
+
+RESULT:
+  pair_verified: null  # да/нет — можно ли внести пару в VERIFIED_HISTORY_PAIRS
+  notes: null  # аномалии, ошибки, ограничения
