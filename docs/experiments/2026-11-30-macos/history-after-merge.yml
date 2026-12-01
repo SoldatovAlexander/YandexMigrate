@@ -1,0 +1,88 @@
+- generic [active] [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - heading "История" [level=1] [ref=f1e9]
+      - generic [ref=f1e12]:
+        - button [aria-hidden] [ref=f1e13] [cursor=pointer]
+        - generic [ref=f1e14]:
+          - generic [aria-hidden] [ref=f1e15]: История поиска
+          - searchbox "История поиска" [ref=f1e16]
+    - generic:
+      - generic: Открыть
+      - generic: Удалить
+  - generic [ref=f1e17]:
+    - menu [ref=f1e19]:
+      - generic:
+        - menuitem "История Brave" [ref=f1e20] [cursor=pointer]
+        - menuitem "Вкладки с других устройств" [ref=f1e21] [cursor=pointer]
+        - menuitem "Удалить данные о работе в браузере" [ref=f1e22] [cursor=pointer]
+    - application [ref=f1e29]:
+      - grid [ref=f1e30]:
+        - generic [ref=f1e33]:
+          - generic:
+            - generic:
+              - row "Сегодня - понедельник, 30 ноября 2026 г.":
+                - rowheader "Сегодня - понедельник, 30 ноября 2026 г.":
+                  - heading "Сегодня - понедельник, 30 ноября 2026 г." [level=2]
+              - row "Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 4 127.0.0.1:18765 Тестовая страница 4 127.0.0.1:18765":
+                - generic [ref=f1e34]:
+                  - gridcell [ref=f1e35]:
+                    - generic [ref=f1e36] [cursor=pointer]:
+                      - checkbox "Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 4 127.0.0.1:18765" [ref=f1e37]
+                      - generic [ref=f1e38]: Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 4 127.0.0.1:18765
+                  - generic [aria-hidden] [ref=f1e39]: 20:22
+                  - gridcell "Тестовая страница 4 127.0.0.1:18765" [ref=f1e40]:
+                    - generic [ref=f1e42]:
+                      - link "Тестовая страница 4" [ref=f1e43] [cursor=pointer]:
+                        - /url: http://127.0.0.1:18765/4.html
+                      - generic [ref=f1e46]: 127.0.0.1:18765
+                  - gridcell [ref=f1e47]:
+                    - button "Действия" [ref=f1e48] [cursor=pointer]
+          - generic:
+            - generic:
+              - row "20:22 Тестовая страница 3 127.0.0.1:18765 Тестовая страница 3 127.0.0.1:18765":
+                - generic [ref=f1e49]:
+                  - gridcell [ref=f1e50]:
+                    - generic [ref=f1e51] [cursor=pointer]:
+                      - checkbox "20:22 Тестовая страница 3 127.0.0.1:18765" [ref=f1e52]
+                      - generic [ref=f1e53]: 20:22 Тестовая страница 3 127.0.0.1:18765
+                  - generic [aria-hidden] [ref=f1e54]: 20:22
+                  - gridcell "Тестовая страница 3 127.0.0.1:18765" [ref=f1e55]:
+                    - generic [ref=f1e57]:
+                      - link "Тестовая страница 3" [ref=f1e58] [cursor=pointer]:
+                        - /url: http://127.0.0.1:18765/3.html
+                      - generic [ref=f1e61]: 127.0.0.1:18765
+                  - gridcell [ref=f1e62]:
+                    - button "Действия" [ref=f1e63] [cursor=pointer]
+          - generic:
+            - generic:
+              - row "20:22 Тестовая страница 1 127.0.0.1:18765 Тестовая страница 1 127.0.0.1:18765":
+                - generic [ref=f1e64]:
+                  - gridcell [ref=f1e65]:
+                    - generic [ref=f1e66] [cursor=pointer]:
+                      - checkbox "20:22 Тестовая страница 1 127.0.0.1:18765" [ref=f1e67]
+                      - generic [ref=f1e68]: 20:22 Тестовая страница 1 127.0.0.1:18765
+                  - generic [aria-hidden] [ref=f1e69]: 20:22
+                  - gridcell "Тестовая страница 1 127.0.0.1:18765" [ref=f1e70]:
+                    - generic [ref=f1e72]:
+                      - link "Тестовая страница 1" [ref=f1e73] [cursor=pointer]:
+                        - /url: http://127.0.0.1:18765/1.html
+                      - generic [ref=f1e76]: 127.0.0.1:18765
+                  - gridcell [ref=f1e77]:
+                    - button "Действия" [ref=f1e78] [cursor=pointer]
+          - generic:
+            - generic:
+              - row "Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 2 127.0.0.1:18765 Тестовая страница 2 127.0.0.1:18765":
+                - generic [ref=f1e79]:
+                  - gridcell [ref=f1e80]:
+                    - generic [ref=f1e81] [cursor=pointer]:
+                      - checkbox "Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 2 127.0.0.1:18765" [ref=f1e82]
+                      - generic [ref=f1e83]: Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 2 127.0.0.1:18765
+                  - generic [aria-hidden] [ref=f1e84]: 20:22
+                  - gridcell "Тестовая страница 2 127.0.0.1:18765" [ref=f1e85]:
+                    - generic [ref=f1e87]:
+                      - link "Тестовая страница 2" [ref=f1e88] [cursor=pointer]:
+                        - /url: http://127.0.0.1:18765/2.html
+                      - generic [ref=f1e91]: 127.0.0.1:18765
+                  - gridcell [ref=f1e92]:
+                    - button "Действия" [ref=f1e93] [cursor=pointer]

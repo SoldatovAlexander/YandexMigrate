@@ -1,0 +1,32 @@
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - generic [ref=f2e6]:
+        - button "Главное меню" [ref=f2e7] [cursor=pointer]
+        - heading "История" [level=1] [ref=f2e8]
+      - button "История поиска" [ref=f2e12] [cursor=pointer]
+    - generic:
+      - generic: Открыть
+      - generic: Удалить
+  - application [ref=f2e18]:
+    - grid [ref=f2e19]:
+      - generic [ref=f2e22]:
+        - generic:
+          - generic:
+            - row "Сегодня - понедельник, 30 ноября 2026 г.":
+              - rowheader "Сегодня - понедельник, 30 ноября 2026 г.":
+                - heading "Сегодня - понедельник, 30 ноября 2026 г." [level=2]
+            - row "Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 4 127.0.0.1:18765 Тестовая страница 4 127.0.0.1:18765":
+              - generic [ref=f2e23]:
+                - gridcell [ref=f2e24]:
+                  - generic [ref=f2e25] [cursor=pointer]:
+                    - checkbox "Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 4 127.0.0.1:18765" [ref=f2e26]
+                    - generic [ref=f2e27]: Сегодня - понедельник, 30 ноября 2026 г. 20:22 Тестовая страница 4 127.0.0.1:18765
+                - generic [aria-hidden] [ref=f2e28]: 20:22
+                - gridcell "Тестовая страница 4 127.0.0.1:18765" [ref=f2e29]:
+                  - generic [ref=f2e31]:
+                    - link "Тестовая страница 4" [ref=f2e32] [cursor=pointer]:
+                      - /url: http://127.0.0.1:18765/4.html
+                    - generic [ref=f2e35]: 127.0.0.1:18765
+                - gridcell [ref=f2e36]:
+                  - button "Действия" [ref=f2e37] [cursor=pointer]
